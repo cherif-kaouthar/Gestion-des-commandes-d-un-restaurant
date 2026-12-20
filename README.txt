@@ -21,4 +21,4 @@ Langue :
 Remarques :
   - Champ ordreArrivee auto-incrémenté à la création de chaque commande.
   - Division, fusion, déplacement et inversion manipulent directement les pointeurs.
-  - Toute la mémoire allouée avec malloc() est libérée avec free() avant la sortie.
+  - Toute la mémoire allouée avec malloc() est libérée avec free() avant la sortie .
