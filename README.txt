@@ -17,8 +17,8 @@ Langue :
     1 = Français, 2 = English, 3 = Español.
   Tous les menus, invites et messages s'adaptent ensuite exclusivement
   à la langue choisie.
+Au lancement, le programme demande obligatoirement de choisir :
+    1 = Français, 2 = English, 3 = Español.
+  Tous les menus, invites et messages s'adaptent ensuite exclusivement
+  à la langue choisie.
 
-Remarques :
-  - Champ ordreArrivee auto-incrémenté à la création de chaque commande.
-  - Division, fusion, déplacement et inversion manipulent directement les pointeurs.
-  - Toute la mémoire allouée avec malloc() est libérée avec free() avant la sortie .
