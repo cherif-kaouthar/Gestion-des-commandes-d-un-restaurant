@@ -21,4 +21,4 @@ Au lancement, le programme demande obligatoirement de choisir :
     1 = Français, 2 = English, 3 = Español.
   Tous les menus, invites et messages s'adaptent ensuite exclusivement
   à la langue choisie.
-
+ .
