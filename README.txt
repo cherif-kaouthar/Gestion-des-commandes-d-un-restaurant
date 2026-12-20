@@ -22,3 +22,5 @@ Au lancement, le programme demande obligatoirement de choisir :
   Tous les menus, invites et messages s'adaptent ensuite exclusivement
   à la langue choisie.
 
+blqqqblqqqq
+just for testing 
