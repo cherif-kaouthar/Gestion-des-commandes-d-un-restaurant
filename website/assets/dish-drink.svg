@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9dfd1"/>
+      <stop offset="1" stop-color="#d5c4b0"/>
+    </linearGradient>
+    <linearGradient id="juice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eab663"/>
+      <stop offset="1" stop-color="#c96f3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <path d="M0 420 L800 360 M0 100 L800 40" stroke="#c7b49e" stroke-width="2" opacity="0.5"/>
+  <g transform="translate(400 260)">
+    <ellipse cx="10" cy="190" rx="130" ry="24" fill="#2a2522" opacity="0.12"/>
+    <!-- Verre -->
+    <path d="M-92 -130 L92 -130 L68 170 Q64 188 44 188 L-44 188 Q-64 188 -68 170 Z" fill="#ffffff" opacity="0.28" stroke="#f6efe4" stroke-width="4"/>
+    <path d="M-84 -60 L84 -60 L68 170 Q64 186 44 186 L-44 186 Q-64 186 -68 170 Z" fill="url(#juice)" opacity="0.85"/>
+    <ellipse cx="0" cy="-60" rx="84" ry="16" fill="#f4c985" opacity="0.8"/>
+    <!-- Glaçons -->
+    <g fill="#fff8ea" opacity="0.45">
+      <rect x="-50" y="-30" width="38" height="38" rx="6" transform="rotate(12 -31 -11)"/>
+      <rect x="12" y="10" width="36" height="36" rx="6" transform="rotate(-15 30 28)"/>
+      <rect x="-36" y="80" width="34" height="34" rx="6" transform="rotate(20 -19 97)"/>
+    </g>
+    <!-- Tranche d'orange -->
+    <g transform="translate(78 -130) rotate(20)">
+      <circle r="42" fill="#e59a3d" stroke="#f6d59b" stroke-width="5"/>
+      <circle r="33" fill="#f3b95b"/>
+      <path d="M0 -30 V30 M-30 0 H30 M-21 -21 L21 21 M21 -21 L-21 21" stroke="#fbe0b0" stroke-width="3"/>
+    </g>
+    <!-- Paille -->
+    <path d="M20 -190 L-24 40" stroke="#7a2e3a" stroke-width="10" stroke-linecap="round"/>
+    <path d="M20 -190 L-24 40" stroke="#a44c58" stroke-width="4" stroke-linecap="round"/>
+    <!-- Menthe -->
+    <ellipse cx="-42" cy="-108" rx="20" ry="9" transform="rotate(-25 -42 -108)" fill="#5f6f52"/>
+    <ellipse cx="-18" cy="-118" rx="16" ry="7" transform="rotate(20 -18 -118)" fill="#6c805c"/>
+  </g>
+</svg>

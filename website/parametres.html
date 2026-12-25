@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Paramètres du restaurant : coordonnées, horaires, carte et recettes avec photos.">
+  <title>Diva's Girl's Restaurant | Paramètres</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page-title="Paramètres">
+  <!-- En-tête / Navigation -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Diva's Girl's Restaurant - Accueil">
+        <span class="brand-mark" data-info="brandMark">Diva's</span>
+        <span class="brand-sub" data-info="brandSub">Girl's Restaurant</span>
+      </a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="reservation.html" class="nav-link">Réserver</a>
+        <a href="reservations.html" class="nav-link">Réservations</a>
+        <a href="parametres.html" class="nav-link active">Paramètres</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Bannière de page -->
+  <section class="page-hero page-hero-settings">
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-content">
+      <p class="eyebrow">Espace de gestion</p>
+      <h1>Paramètres</h1>
+      <p>Personnalisez les informations du restaurant, la carte, les recettes et leurs photos.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- Onglets -->
+      <div class="tabs" role="tablist" aria-label="Sections des paramètres">
+        <button type="button" class="tab-btn active" data-tab="tab-info" role="tab" aria-selected="true">Informations</button>
+        <button type="button" class="tab-btn" data-tab="tab-menu" role="tab" aria-selected="false">Carte &amp; recettes</button>
+        <button type="button" class="tab-btn" data-tab="tab-backup" role="tab" aria-selected="false">Sauvegarde</button>
+      </div>
+
+      <!-- Onglet 1 : Informations -->
+      <div id="tab-info" class="tab-panel active" role="tabpanel">
+        <div class="settings-card">
+          <p class="eyebrow">Coordonnées</p>
+          <h2>Informations du restaurant</h2>
+          <p class="settings-intro">Ces informations sont mises à jour automatiquement sur toutes les pages du site.</p>
+
+          <form id="info-form" class="settings-form">
+            <div class="form-row form-row-3">
+              <div class="form-group">
+                <label for="cfg-brandMark">Nom court (logo)</label>
+                <input type="text" id="cfg-brandMark" required>
+              </div>
+              <div class="form-group">
+                <label for="cfg-brandSub">Sous-titre (logo)</label>
+                <input type="text" id="cfg-brandSub" required>
+              </div>
+              <div class="form-group">
+                <label for="cfg-fullName">Nom complet</label>
+                <input type="text" id="cfg-fullName" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cfg-phone">Téléphone</label>
+                <input type="tel" id="cfg-phone" required>
+              </div>
+              <div class="form-group">
+                <label for="cfg-email">Adresse e-mail</label>
+                <input type="email" id="cfg-email" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cfg-address">Adresse</label>
+              <input type="text" id="cfg-address" required>
+            </div>
+
+            <div class="form-divider"><span>Horaires d'ouverture</span></div>
+
+            <div class="form-row form-row-3">
+              <div class="form-group">
+                <label for="cfg-weekdays">Lundi - Vendredi</label>
+                <input type="text" id="cfg-weekdays">
+              </div>
+              <div class="form-group">
+                <label for="cfg-saturday">Samedi</label>
+                <input type="text" id="cfg-saturday">
+              </div>
+              <div class="form-group">
+                <label for="cfg-sunday">Dimanche</label>
+                <input type="text" id="cfg-sunday">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cfg-groupNote">Note sur les groupes</label>
+              <textarea id="cfg-groupNote" rows="2"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Enregistrer les informations</button>
+              <span id="info-feedback" class="inline-feedback" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Onglet 2 : Carte & recettes -->
+      <div id="tab-menu" class="tab-panel" role="tabpanel">
+        <div class="settings-card">
+          <div class="section-heading-row">
+            <div>
+              <p class="eyebrow">La carte</p>
+              <h2>Gérer les recettes</h2>
+            </div>
+            <button type="button" id="btn-new-recipe" class="btn btn-primary">+ Ajouter une recette</button>
+          </div>
+
+          <div class="menu-toolbar">
+            <label for="filter-category">Filtrer par catégorie :</label>
+            <select id="filter-category" class="compact-select">
+              <option value="">Toutes les catégories</option>
+            </select>
+            <span id="recipe-count" class="toolbar-count"></span>
+          </div>
+
+          <!-- Éditeur de recette (masqué par défaut) -->
+          <div id="recipe-editor" class="recipe-editor" hidden>
+            <div class="recipe-editor-head">
+              <h3 id="editor-title">Nouvelle recette</h3>
+              <button type="button" id="btn-close-editor" class="btn-icon" aria-label="Fermer l'éditeur">&times;</button>
+            </div>
+            <form id="recipe-form" class="settings-form">
+              <div class="form-row form-row-3">
+                <div class="form-group">
+                  <label for="rec-category">Catégorie <span class="required">*</span></label>
+                  <select id="rec-category" required></select>
+                </div>
+                <div class="form-group">
+                  <label for="rec-name">Nom de la recette <span class="required">*</span></label>
+                  <input type="text" id="rec-name" required placeholder="Ex : Tarte au citron">
+                </div>
+                <div class="form-group">
+                  <label for="rec-price">Prix (€) <span class="required">*</span></label>
+                  <input type="number" id="rec-price" step="0.01" min="0" required placeholder="Ex : 12">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="rec-description">Description</label>
+                <textarea id="rec-description" rows="2" placeholder="Ingrédients, préparation, accompagnement..."></textarea>
+              </div>
+
+              <div class="form-row recipe-image-row">
+                <div class="form-group">
+                  <label for="rec-image-file">Photo de la recette (depuis votre appareil)</label>
+                  <input type="file" id="rec-image-file" accept="image/*" class="file-input">
+                  <small class="field-hint">Image compressée automatiquement et enregistrée localement.</small>
+                </div>
+                <div class="form-group">
+                  <label for="rec-image-url">Ou lien vers une image (URL)</label>
+                  <input type="text" id="rec-image-url" placeholder="https://... ou assets/...">
+                  <button type="button" id="btn-default-image" class="link-btn">Utiliser l'image par défaut de la catégorie</button>
+                </div>
+                <div class="form-group">
+                  <label>Aperçu</label>
+                  <div id="rec-image-preview" class="recipe-preview" role="img" aria-label="Aperçu de la photo"></div>
+                </div>
+              </div>
+
+              <label class="checkbox-label">
+                <input type="checkbox" id="rec-featured">
+                <span>Afficher cette recette en avant sur la page d'accueil</span>
+              </label>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Enregistrer la recette</button>
+                <button type="button" id="btn-cancel-editor" class="btn btn-ghost">Annuler</button>
+                <span id="recipe-feedback" class="inline-feedback" aria-live="polite"></span>
+              </div>
+            </form>
+          </div>
+
+          <!-- Liste des recettes -->
+          <div id="recipe-list" class="recipe-list"></div>
+        </div>
+      </div>
+
+      <!-- Onglet 3 : Sauvegarde -->
+      <div id="tab-backup" class="tab-panel" role="tabpanel">
+        <div class="settings-card">
+          <p class="eyebrow">Données locales</p>
+          <h2>Sauvegarde &amp; réinitialisation</h2>
+          <p class="settings-intro">
+            Les paramètres et les réservations sont enregistrés dans ce navigateur uniquement.
+            Exportez un fichier JSON pour les conserver ou les transférer sur un autre appareil.
+          </p>
+
+          <div class="backup-actions">
+            <div class="backup-box">
+              <h3>Exporter</h3>
+              <p>Télécharge un fichier contenant les informations, la carte, les photos et les réservations.</p>
+              <button type="button" id="btn-export" class="btn btn-primary">Exporter les données (JSON)</button>
+            </div>
+            <div class="backup-box">
+              <h3>Importer</h3>
+              <p>Restaure un fichier JSON précédemment exporté (remplace les données actuelles).</p>
+              <input type="file" id="input-import" accept="application/json,.json" class="file-input">
+              <button type="button" id="btn-import" class="btn btn-outline-dark">Importer les données</button>
+            </div>
+            <div class="backup-box">
+              <h3>Réinitialiser</h3>
+              <p>Revient aux informations et à la carte d'origine. Les réservations ne sont pas supprimées.</p>
+              <button type="button" id="btn-reset-config" class="btn btn-danger">Réinitialiser le restaurant</button>
+            </div>
+          </div>
+          <p id="backup-feedback" class="inline-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <div class="brand brand-footer">
+          <span class="brand-mark" data-info="brandMark">Diva's</span>
+          <span class="brand-sub" data-info="brandSub">Girl's Restaurant</span>
+        </div>
+        <p>Une cuisine généreuse, une ambiance chaleureuse, et le plaisir de partager.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reservation.html">Réserver</a></li>
+          <li><a href="reservations.html">Réservations</a></li>
+          <li><a href="parametres.html">Paramètres</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Horaires</h4>
+        <ul class="footer-list">
+          <li><span>Lun - Ven</span> <span data-info="hours.weekdays">11h00 - 22h00</span></li>
+          <li><span>Samedi</span> <span data-info="hours.saturday">12h00 - 23h00</span></li>
+          <li><span>Dimanche</span> <span data-info="hours.sunday">12h00 - 17h00</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-list footer-contact">
+          <li data-info="address">12 Rue de la Saveur, 75000 Paris</li>
+          <li><a href="tel:+33123456789" data-info="phoneHref">+33 1 23 45 67 89</a></li>
+          <li><a href="mailto:contact@divasgirls.fr" data-info="email">contact@divasgirls.fr</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year"></span> <span data-info="fullName">Diva's Girl's Restaurant</span>. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+  <script src="parametres.js"></script>
+</body>
+</html>

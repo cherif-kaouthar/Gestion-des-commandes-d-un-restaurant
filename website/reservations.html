@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calendrier et liste des réservations du restaurant.">
+  <title>Diva's Girl's Restaurant | Réservations</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page-title="Réservations">
+  <!-- En-tête / Navigation -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Diva's Girl's Restaurant - Accueil">
+        <span class="brand-mark" data-info="brandMark">Diva's</span>
+        <span class="brand-sub" data-info="brandSub">Girl's Restaurant</span>
+      </a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="reservation.html" class="nav-link">Réserver</a>
+        <a href="reservations.html" class="nav-link active">Réservations</a>
+        <a href="parametres.html" class="nav-link">Paramètres</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Bannière de page -->
+  <section class="page-hero page-hero-reservation">
+    <div class="page-hero-overlay"></div>
+    <div class="container page-hero-content">
+      <p class="eyebrow">Espace de gestion</p>
+      <h1>Réservations</h1>
+      <p>Consultez le calendrier, suivez les demandes et gérez vos tables.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading-row">
+        <div>
+          <p class="eyebrow">Planning</p>
+          <h2>Calendrier &amp; liste</h2>
+        </div>
+        <div class="toolbar-buttons">
+          <button type="button" id="btn-add-res" class="btn btn-primary">+ Ajouter une réservation</button>
+          <button type="button" id="btn-export-csv" class="btn btn-outline-dark">Exporter CSV</button>
+        </div>
+      </div>
+
+      <!-- Panneau d'ajout manuel -->
+      <div id="res-editor" class="settings-card res-editor" hidden>
+        <div class="recipe-editor-head">
+          <h3>Nouvelle réservation</h3>
+          <button type="button" id="btn-close-res-editor" class="btn-icon" aria-label="Fermer">&times;</button>
+        </div>
+        <form id="res-form" class="settings-form">
+          <div class="form-row form-row-3">
+            <div class="form-group">
+              <label for="r-name">Nom complet <span class="required">*</span></label>
+              <input type="text" id="r-name" required>
+            </div>
+            <div class="form-group">
+              <label for="r-phone">Téléphone <span class="required">*</span></label>
+              <input type="tel" id="r-phone" required>
+            </div>
+            <div class="form-group">
+              <label for="r-email">E-mail <span class="required">*</span></label>
+              <input type="email" id="r-email" required>
+            </div>
+          </div>
+          <div class="form-row form-row-3">
+            <div class="form-group">
+              <label for="r-guests">Nombre de personnes <span class="required">*</span></label>
+              <input type="number" id="r-guests" min="1" max="99" value="2" required>
+            </div>
+            <div class="form-group">
+              <label for="r-date">Date <span class="required">*</span></label>
+              <input type="date" id="r-date" required>
+            </div>
+            <div class="form-group">
+              <label for="r-time">Heure <span class="required">*</span></label>
+              <input type="time" id="r-time" value="20:00" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="r-status">Statut</label>
+              <select id="r-status">
+                <option value="En attente">En attente</option>
+                <option value="Confirmée">Confirmée</option>
+                <option value="Annulée">Annulée</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="r-message">Message</label>
+              <input type="text" id="r-message" placeholder="Allergie, occasion spéciale...">
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Ajouter la réservation</button>
+            <button type="button" id="btn-cancel-res-editor" class="btn btn-ghost">Annuler</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="reservations-layout">
+        <!-- Calendrier -->
+        <div class="calendar-card">
+          <div class="calendar-head">
+            <button type="button" id="cal-prev" class="btn-icon" aria-label="Mois précédent">&#8249;</button>
+            <h3 id="cal-month-label">Décembre 2026</h3>
+            <button type="button" id="cal-next" class="btn-icon" aria-label="Mois suivant">&#8250;</button>
+          </div>
+          <div class="calendar-weekdays">
+            <span>Lun</span><span>Mar</span><span>Mer</span><span>Jeu</span><span>Ven</span><span>Sam</span><span>Dim</span>
+          </div>
+          <div id="calendar-grid" class="calendar-grid"></div>
+          <div class="calendar-footer">
+            <button type="button" id="cal-today" class="link-btn">Aujourd'hui</button>
+            <span class="calendar-legend"><span class="legend-dot"></span> Jour avec réservation</span>
+          </div>
+        </div>
+
+        <!-- Liste -->
+        <div class="list-card">
+          <div class="list-head">
+            <h3>Liste des réservations <span id="res-total" class="count-pill">0</span></h3>
+            <p id="active-date-filter" class="active-filter" hidden></p>
+          </div>
+
+          <div class="list-filters">
+            <div class="form-group">
+              <label for="filter-status">Statut</label>
+              <select id="filter-status" class="compact-select">
+                <option value="">Tous</option>
+                <option value="En attente">En attente</option>
+                <option value="Confirmée">Confirmée</option>
+                <option value="Annulée">Annulée</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="filter-search">Rechercher</label>
+              <input type="search" id="filter-search" class="compact-select" placeholder="Nom, téléphone, e-mail...">
+            </div>
+            <button type="button" id="btn-clear-filters" class="btn btn-small btn-ghost">Effacer les filtres</button>
+          </div>
+
+          <div class="table-wrap">
+            <table class="res-table">
+              <thead>
+                <tr>
+                  <th>Date &amp; heure</th>
+                  <th>Client</th>
+                  <th>Pers.</th>
+                  <th>Statut</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="res-table-body"></tbody>
+            </table>
+          </div>
+          <div id="res-empty" class="empty-state">Aucune réservation pour le moment.</div>
+
+          <div class="list-footer">
+            <button type="button" id="btn-demo" class="link-btn">Charger des exemples</button>
+            <button type="button" id="btn-clear-all" class="link-btn danger-link">Tout effacer</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <div class="brand brand-footer">
+          <span class="brand-mark" data-info="brandMark">Diva's</span>
+          <span class="brand-sub" data-info="brandSub">Girl's Restaurant</span>
+        </div>
+        <p>Une cuisine généreuse, une ambiance chaleureuse, et le plaisir de partager.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reservation.html">Réserver</a></li>
+          <li><a href="reservations.html">Réservations</a></li>
+          <li><a href="parametres.html">Paramètres</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Horaires</h4>
+        <ul class="footer-list">
+          <li><span>Lun - Ven</span> <span data-info="hours.weekdays">11h00 - 22h00</span></li>
+          <li><span>Samedi</span> <span data-info="hours.saturday">12h00 - 23h00</span></li>
+          <li><span>Dimanche</span> <span data-info="hours.sunday">12h00 - 17h00</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-list footer-contact">
+          <li data-info="address">12 Rue de la Saveur, 75000 Paris</li>
+          <li><a href="tel:+33123456789" data-info="phoneHref">+33 1 23 45 67 89</a></li>
+          <li><a href="mailto:contact@divasgirls.fr" data-info="email">contact@divasgirls.fr</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year"></span> <span data-info="fullName">Diva's Girl's Restaurant</span>. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+  <script src="reservations.js"></script>
+</body>
+</html>

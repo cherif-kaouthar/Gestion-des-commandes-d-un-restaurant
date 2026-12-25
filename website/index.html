@@ -8,13 +8,13 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page-title="Accueil">
   <!-- En-tête / Navigation -->
   <header class="site-header">
     <div class="container nav-bar">
       <a class="brand" href="index.html" aria-label="Diva's Girl's Restaurant - Accueil">
-        <span class="brand-mark">Diva's</span>
-        <span class="brand-sub">Girl's Restaurant</span>
+        <span class="brand-mark" data-info="brandMark">Diva's</span>
+        <span class="brand-sub" data-info="brandSub">Girl's Restaurant</span>
       </a>
       <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span></span>
@@ -22,8 +22,9 @@
       <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
         <a href="index.html" class="nav-link active">Accueil</a>
         <a href="menu.html" class="nav-link">Menu</a>
-        <a href="reservation.html" class="nav-link">Réservation</a>
-        <a href="reservation.html" class="btn btn-primary nav-cta">Réserver une table</a>
+        <a href="reservation.html" class="nav-link">Réserver</a>
+        <a href="reservations.html" class="nav-link">Réservations</a>
+        <a href="parametres.html" class="nav-link">Paramètres</a>
       </nav>
     </div>
   </header>
@@ -35,7 +36,7 @@
       <p class="eyebrow">Bienvenue chez nous</p>
       <h1>Des saveurs qui racontent <span class="highlight">une histoire</span></h1>
       <p class="hero-lead">
-        Chez Diva's Girl's Restaurant, chaque assiette est préparée avec passion,
+        Chez <span data-info="fullName">Diva's Girl's Restaurant</span>, chaque assiette est préparée avec passion,
         des ingrédients frais et une touche de générosité. Installez-vous, on s'occupe du reste.
       </p>
       <div class="hero-actions">
@@ -59,7 +60,7 @@
         <p class="eyebrow">Notre histoire</p>
         <h2>Une cuisine chaleureuse, <br>comme à la maison</h2>
         <p>
-          Diva's Girl's Restaurant est né d'une passion simple : partager de bons plats
+          <span data-info="fullName">Diva's Girl's Restaurant</span> est né d'une passion simple : partager de bons plats
           dans une ambiance douce et conviviale. Notre équipe sélectionne chaque jour des
           produits frais pour vous offrir une cuisine généreuse, sincère et pleine de goût.
         </p>
@@ -118,38 +119,7 @@
         </div>
         <a href="menu.html" class="link-arrow">Voir tout le menu <span aria-hidden="true">&rarr;</span></a>
       </div>
-      <div class="preview-grid">
-        <article class="dish-card">
-          <div class="dish-image" style="background-image: url('assets/dish-salad.svg');" role="img" aria-label="Salade fraîcheur"></div>
-          <div class="dish-body">
-            <div class="dish-top">
-              <h3>Salade Fraîcheur</h3>
-              <span class="dish-price">9 €</span>
-            </div>
-            <p>Croquante et colorée, assaisonnée d'une vinaigrette maison.</p>
-          </div>
-        </article>
-        <article class="dish-card">
-          <div class="dish-image" style="background-image: url('assets/dish-chicken.svg');" role="img" aria-label="Poulet rôti aux herbes"></div>
-          <div class="dish-body">
-            <div class="dish-top">
-              <h3>Poulet Rôti aux Herbes</h3>
-              <span class="dish-price">16 €</span>
-            </div>
-            <p>Tendre et parfumé, servi avec légumes de saison.</p>
-          </div>
-        </article>
-        <article class="dish-card">
-          <div class="dish-image" style="background-image: url('assets/dish-dessert.svg');" role="img" aria-label="Fondant au chocolat"></div>
-          <div class="dish-body">
-            <div class="dish-top">
-              <h3>Fondant au Chocolat</h3>
-              <span class="dish-price">8 €</span>
-            </div>
-            <p>Cœur coulant, intense et gourmand, un pur délice.</p>
-          </div>
-        </article>
-      </div>
+      <div id="featured-dishes" class="preview-grid"></div>
     </div>
   </section>
 
@@ -163,7 +133,7 @@
       </div>
       <div class="cta-action">
         <a href="reservation.html" class="btn btn-primary btn-light-text">Réserver maintenant</a>
-        <p class="cta-note">Ou appelez-nous au <strong>+33 1 23 45 67 89</strong></p>
+        <p class="cta-note">Ou appelez-nous au <strong data-info="phone">+33 1 23 45 67 89</strong></p>
       </div>
     </div>
   </section>
@@ -173,8 +143,8 @@
     <div class="container footer-grid">
       <div class="footer-col footer-brand">
         <div class="brand brand-footer">
-          <span class="brand-mark">Diva's</span>
-          <span class="brand-sub">Girl's Restaurant</span>
+          <span class="brand-mark" data-info="brandMark">Diva's</span>
+          <span class="brand-sub" data-info="brandSub">Girl's Restaurant</span>
         </div>
         <p>Une cuisine généreuse, une ambiance chaleureuse, et le plaisir de partager.</p>
       </div>
@@ -183,31 +153,34 @@
         <ul class="footer-links">
           <li><a href="index.html">Accueil</a></li>
           <li><a href="menu.html">Menu</a></li>
-          <li><a href="reservation.html">Réservation</a></li>
+          <li><a href="reservation.html">Réserver</a></li>
+          <li><a href="reservations.html">Réservations</a></li>
+          <li><a href="parametres.html">Paramètres</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Horaires</h4>
         <ul class="footer-list">
-          <li><span>Lun - Ven</span> <span>11h00 - 22h00</span></li>
-          <li><span>Samedi</span> <span>12h00 - 23h00</span></li>
-          <li><span>Dimanche</span> <span>12h00 - 17h00</span></li>
+          <li><span>Lun - Ven</span> <span data-info="hours.weekdays">11h00 - 22h00</span></li>
+          <li><span>Samedi</span> <span data-info="hours.saturday">12h00 - 23h00</span></li>
+          <li><span>Dimanche</span> <span data-info="hours.sunday">12h00 - 17h00</span></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Contact</h4>
         <ul class="footer-list footer-contact">
-          <li>12 Rue de la Saveur, 75000 Paris</li>
-          <li><a href="tel:+33123456789">+33 1 23 45 67 89</a></li>
-          <li><a href="mailto:contact@divasgirls.fr">contact@divasgirls.fr</a></li>
+          <li data-info="address">12 Rue de la Saveur, 75000 Paris</li>
+          <li><a href="tel:+33123456789" data-info="phoneHref">+33 1 23 45 67 89</a></li>
+          <li><a href="mailto:contact@divasgirls.fr" data-info="email">contact@divasgirls.fr</a></li>
         </ul>
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>&copy; <span id="current-year"></span> Diva's Girl's Restaurant. Tous droits réservés.</p>
+      <p>&copy; <span id="current-year"></span> <span data-info="fullName">Diva's Girl's Restaurant</span>. Tous droits réservés.</p>
     </div>
   </footer>
 
+  <script src="data.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
