@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eee4d6"/>
+      <stop offset="1" stop-color="#dccdb9"/>
+    </linearGradient>
+    <radialGradient id="plate" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset="1" stop-color="#e6dac9"/>
+    </radialGradient>
+    <radialGradient id="fondant" cx="0.4" cy="0.35" r="0.65">
+      <stop offset="0" stop-color="#8a4b32"/>
+      <stop offset="0.7" stop-color="#5c2f20"/>
+      <stop offset="1" stop-color="#3d1e15"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <path d="M0 420 L800 360 M0 100 L800 40" stroke="#cdbba5" stroke-width="2" opacity="0.5"/>
+  <g transform="translate(400 260)">
+    <circle cx="8" cy="14" r="205" fill="#2a2522" opacity="0.12"/>
+    <circle r="202" fill="url(#plate)"/>
+    <circle r="160" fill="none" stroke="#d5c4ae" stroke-width="3"/>
+    <circle r="128" fill="#faf6ee"/>
+    <!-- Fondant au chocolat -->
+    <circle cx="0" cy="-4" r="86" fill="url(#fondant)"/>
+    <circle cx="0" cy="-4" r="78" fill="none" stroke="#9f6145" stroke-width="3" opacity="0.5"/>
+    <!-- Cœur coulant -->
+    <path d="M-38 6 C-30 -20 28 -26 44 4 C50 30 12 48 -14 40 C-36 34 -44 22 -38 6 Z" fill="#3b1c13"/>
+    <path d="M-24 6 C-16 -10 20 -14 30 6 C34 22 6 34 -10 28 C-24 24 -28 16 -24 6 Z" fill="#6b3422" opacity="0.8"/>
+    <!-- Crème / glace -->
+    <ellipse cx="52" cy="-56" rx="34" ry="26" fill="#fdf8ee" stroke="#e6dac7" stroke-width="2"/>
+    <path d="M32 -52 Q52 -40 72 -52" fill="none" stroke="#e8dcc9" stroke-width="3"/>
+    <!-- Fruits rouges -->
+    <g fill="#7a2e3a">
+      <circle cx="-62" cy="-54" r="13"/><circle cx="-44" cy="-70" r="10"/>
+      <circle cx="78" cy="46" r="12"/>
+    </g>
+    <g fill="#a44b56" opacity="0.75">
+      <circle cx="-66" cy="-58" r="4"/><circle cx="74" cy="42" r="4"/>
+    </g>
+    <!-- Feuille de menthe -->
+    <ellipse cx="-52" cy="-82" rx="14" ry="7" transform="rotate(-35 -52 -82)" fill="#5f6f52"/>
+    <path d="M-58 -78 L-46 -86" stroke="#3f4e35" stroke-width="1.5"/>
+    <!-- Cacao saupoudré -->
+    <g fill="#5c3928" opacity="0.55">
+      <circle cx="-95" cy="30" r="3"/><circle cx="-105" cy="10" r="2"/>
+      <circle cx="96" cy="-20" r="2.5"/><circle cx="100" cy="10" r="2"/>
+      <circle cx="-15" cy="92" r="2.5"/><circle cx="18" cy="96" r="2"/>
+    </g>
+  </g>
+</svg>

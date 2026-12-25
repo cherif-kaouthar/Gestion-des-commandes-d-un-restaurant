@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e7dccd"/>
+      <stop offset="1" stop-color="#d3c2ad"/>
+    </linearGradient>
+    <radialGradient id="plate" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset="1" stop-color="#e2d5c4"/>
+    </radialGradient>
+    <linearGradient id="roast" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c37b4b"/>
+      <stop offset="0.5" stop-color="#a35c34"/>
+      <stop offset="1" stop-color="#7d4326"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <path d="M0 420 L800 360 M0 100 L800 40" stroke="#c5b39d" stroke-width="2" opacity="0.5"/>
+  <g transform="translate(400 260)">
+    <circle cx="8" cy="14" r="205" fill="#2a2522" opacity="0.12"/>
+    <circle r="202" fill="url(#plate)"/>
+    <circle r="160" fill="none" stroke="#d2c0ab" stroke-width="3"/>
+    <circle r="128" fill="#faf6ee"/>
+    <!-- Pommes grenaille -->
+    <g fill="#d9ae62">
+      <ellipse cx="-78" cy="62" rx="24" ry="18" transform="rotate(-15 -78 62)"/>
+      <ellipse cx="-40" cy="78" rx="22" ry="17" transform="rotate(20 -40 78)"/>
+      <ellipse cx="5" cy="80" rx="24" ry="18" transform="rotate(-10 5 80)"/>
+      <ellipse cx="52" cy="72" rx="22" ry="16" transform="rotate(15 52 72)"/>
+    </g>
+    <g fill="#e8c98c" opacity="0.7">
+      <ellipse cx="-83" cy="56" rx="10" ry="6"/><ellipse cx="-2" cy="74" rx="10" ry="6"/>
+    </g>
+    <!-- Légumes verts -->
+    <g fill="#5f6f52">
+      <ellipse cx="88" cy="10" rx="26" ry="16" transform="rotate(-30 88 10)"/>
+      <ellipse cx="95" cy="-30" rx="24" ry="14" transform="rotate(25 95 -30)"/>
+      <ellipse cx="70" cy="-62" rx="22" ry="13" transform="rotate(-15 70 -62)"/>
+      <ellipse cx="-90" cy="-15" rx="24" ry="14" transform="rotate(35 -90 -15)"/>
+    </g>
+    <!-- Poulet rôti -->
+    <path d="M-82 -20 C-70 -72 20 -85 78 -48 C108 -28 100 30 52 48 C-10 70 -88 38 -82 -20 Z" fill="url(#roast)"/>
+    <path d="M-62 -26 C-50 -58 18 -68 62 -40 C82 -26 78 18 40 32 C-8 48 -66 22 -62 -26 Z" fill="#c98552" opacity="0.75"/>
+    <path d="M-40 -30 Q0 -48 42 -22 M-35 -4 Q5 -20 50 4" fill="none" stroke="#7a4023" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+    <!-- Herbes -->
+    <g fill="#4f6344">
+      <ellipse cx="8" cy="-38" rx="16" ry="7" transform="rotate(-20 8 -38)"/>
+      <ellipse cx="-25" cy="-12" rx="14" ry="6" transform="rotate(25 -25 -12)"/>
+      <ellipse cx="38" cy="20" rx="14" ry="6" transform="rotate(-10 38 20)"/>
+    </g>
+    <!-- Jus -->
+    <path d="M-60 42 Q10 95 72 40" fill="none" stroke="#8d5635" stroke-width="5" opacity="0.4" stroke-linecap="round"/>
+  </g>
+</svg>

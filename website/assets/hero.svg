@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a312c"/>
+      <stop offset="0.55" stop-color="#4a3b33"/>
+      <stop offset="1" stop-color="#2c2824"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.68" cy="0.36" r="0.42">
+      <stop offset="0" stop-color="#e3c493" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#e3c493" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b4f3d"/>
+      <stop offset="1" stop-color="#3d2d24"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="plate" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#fbf6ee"/>
+      <stop offset="0.75" stop-color="#e8ded1"/>
+      <stop offset="1" stop-color="#c5b6a4"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+
+  <!-- Bokeh / lumières douces -->
+  <g opacity="0.16" fill="#f0d5a8">
+    <circle cx="180" cy="140" r="26"/><circle cx="360" cy="90" r="14"/>
+    <circle cx="620" cy="120" r="20"/><circle cx="1280" cy="130" r="32"/>
+    <circle cx="1450" cy="220" r="18"/><circle cx="1120" cy="80" r="12"/>
+  </g>
+
+  <!-- Feuillage décoratif -->
+  <g opacity="0.25" fill="#5f6f52">
+    <path d="M1320 0 C1260 120 1300 220 1400 280 C1380 160 1420 80 1520 20 Z"/>
+    <path d="M1480 40 C1400 140 1420 260 1540 330 C1490 200 1540 120 1600 90 Z"/>
+    <path d="M1200 0 C1160 80 1180 160 1260 210 C1230 110 1280 50 1360 10 Z"/>
+  </g>
+
+  <!-- Nappe / table -->
+  <path d="M0 560 L1600 480 L1600 1000 L0 1000 Z" fill="url(#table)"/>
+  <path d="M0 560 L1600 480 L1600 505 L0 585 Z" fill="#8a6b54" opacity="0.5"/>
+  <path d="M0 620 L1600 540 L1600 1000 L0 1000 Z" fill="#4b382d" opacity="0.55"/>
+
+  <!-- Serviette / chemin de table -->
+  <path d="M760 500 L980 490 L1120 1000 L680 1000 Z" fill="#e9dfd1" opacity="0.16"/>
+
+  <!-- Assiette principale (droite) -->
+  <g transform="translate(1120,720)">
+    <ellipse cx="0" cy="18" rx="235" ry="90" fill="#1e1815" opacity="0.4"/>
+    <ellipse cx="0" cy="0" rx="225" ry="86" fill="url(#plate)"/>
+    <ellipse cx="0" cy="0" rx="185" ry="68" fill="none" stroke="#c9b8a5" stroke-width="4"/>
+    <ellipse cx="0" cy="-2" rx="132" ry="48" fill="#f7f1e8"/>
+    <!-- plat -->
+    <ellipse cx="-10" cy="-6" rx="72" ry="28" fill="#8d4a3c"/>
+    <ellipse cx="-10" cy="-9" rx="58" ry="20" fill="#b5634f"/>
+    <g fill="#5f6f52">
+      <ellipse cx="70" cy="8" rx="18" ry="7" transform="rotate(-15 70 8)"/>
+      <ellipse cx="92" cy="-4" rx="14" ry="6" transform="rotate(20 92 -4)"/>
+      <ellipse cx="-85" cy="6" rx="16" ry="6" transform="rotate(10 -85 6)"/>
+    </g>
+    <g fill="#d8a95c" opacity="0.9">
+      <circle cx="20" cy="14" r="5"/><circle cx="35" cy="18" r="4"/><circle cx="-40" cy="-18" r="4"/>
+    </g>
+  </g>
+
+  <!-- Deuxième assiette (gauche, partielle) -->
+  <g transform="translate(360,840)" opacity="0.9">
+    <ellipse cx="0" cy="16" rx="210" ry="82" fill="#1e1815" opacity="0.35"/>
+    <ellipse cx="0" cy="0" rx="200" ry="76" fill="url(#plate)"/>
+    <ellipse cx="0" cy="0" rx="160" ry="58" fill="none" stroke="#c9b8a5" stroke-width="3"/>
+  </g>
+
+  <!-- Verre à vin -->
+  <g transform="translate(1030,560)">
+    <ellipse cx="0" cy="0" rx="44" ry="14" fill="url(#glass)" stroke="#f5e8d6" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M-44 0 C-42 60 -20 88 -14 96 L-14 165 M44 0 C42 60 20 88 14 96 L14 165" fill="none" stroke="#f5e8d6" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M-41 40 C-30 55 30 55 41 40 C34 82 18 92 0 92 C-18 92 -34 82 -41 40 Z" fill="#7a2e3a" opacity="0.72"/>
+    <ellipse cx="0" cy="165" rx="52" ry="12" fill="none" stroke="#f5e8d6" stroke-opacity="0.35" stroke-width="2"/>
+    <ellipse cx="0" cy="40" rx="38" ry="9" fill="#a24b56" opacity="0.55"/>
+  </g>
+
+  <!-- Bougie -->
+  <g transform="translate(880,570)">
+    <rect x="-22" y="0" width="44" height="105" rx="4" fill="#f0e6d8"/>
+    <ellipse cx="0" cy="0" rx="22" ry="7" fill="#fff8ed"/>
+    <path d="M0 -8 C10 -30 4 -48 0 -58 C-8 -42 -12 -24 0 -8 Z" fill="#f6c978"/>
+    <path d="M0 -6 C5 -20 2 -32 0 -38 C-4 -28 -5 -16 0 -6 Z" fill="#fff3cf"/>
+    <ellipse cx="0" cy="-30" rx="120" ry="90" fill="#f5d49c" opacity="0.12"/>
+    <ellipse cx="0" cy="112" rx="46" ry="12" fill="#d8c3a5"/>
+  </g>
+
+  <!-- Couverts -->
+  <g stroke="#d7cbb9" stroke-width="6" stroke-linecap="round" opacity="0.75">
+    <path d="M1290 645 L1360 880"/>
+    <path d="M1330 640 L1415 880"/>
+    <path d="M700 650 L650 890"/>
+  </g>
+</svg>

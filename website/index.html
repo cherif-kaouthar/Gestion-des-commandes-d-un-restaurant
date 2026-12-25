@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Diva's Girl's Restaurant - Cuisine généreuse et chaleureuse. Découvrez notre menu et réservez votre table.">
+  <title>Diva's Girl's Restaurant | Accueil</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- En-tête / Navigation -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Diva's Girl's Restaurant - Accueil">
+        <span class="brand-mark">Diva's</span>
+        <span class="brand-sub">Girl's Restaurant</span>
+      </a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <a href="index.html" class="nav-link active">Accueil</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="reservation.html" class="nav-link">Réservation</a>
+        <a href="reservation.html" class="btn btn-primary nav-cta">Réserver une table</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Héro -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow">Bienvenue chez nous</p>
+      <h1>Des saveurs qui racontent <span class="highlight">une histoire</span></h1>
+      <p class="hero-lead">
+        Chez Diva's Girl's Restaurant, chaque assiette est préparée avec passion,
+        des ingrédients frais et une touche de générosité. Installez-vous, on s'occupe du reste.
+      </p>
+      <div class="hero-actions">
+        <a href="reservation.html" class="btn btn-primary">Réserver une table</a>
+        <a href="menu.html" class="btn btn-outline">Découvrir le menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- À propos / Introduction -->
+  <section class="section section-about">
+    <div class="container about-grid">
+      <div class="about-image-wrap">
+        <img src="assets/about.svg" alt="Table dressée avec des plats raffinés" class="about-image">
+        <div class="about-badge">
+          <span class="badge-top">Fait maison</span>
+          <span class="badge-bottom">avec amour</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="eyebrow">Notre histoire</p>
+        <h2>Une cuisine chaleureuse, <br>comme à la maison</h2>
+        <p>
+          Diva's Girl's Restaurant est né d'une passion simple : partager de bons plats
+          dans une ambiance douce et conviviale. Notre équipe sélectionne chaque jour des
+          produits frais pour vous offrir une cuisine généreuse, sincère et pleine de goût.
+        </p>
+        <p>
+          Que ce soit pour un déjeuner entre amis, un dîner en famille ou une occasion
+          spéciale, nous vous accueillons avec le sourire et le cœur.
+        </p>
+        <div class="about-signature">
+          <span class="signature-line"></span>
+          <span class="signature-text">L'équipe Diva's Girl's</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Points forts -->
+  <section class="section section-features">
+    <div class="container">
+      <div class="section-heading center">
+        <p class="eyebrow">Pourquoi nous choisir</p>
+        <h2>Le goût du vrai</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 6.5c-2-3-7-2.5-8.5.5C2 10 3.5 14 12 19.5 20.5 14 22 10 20.5 7c-1.5-3-6.5-3.5-8.5-.5z"/></svg>
+          </div>
+          <h3>Fait avec passion</h3>
+          <p>Des recettes préparées maison, avec soin et générosité, pour un vrai moment de plaisir.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c-4.5 0-8 3-8 7 0 3 1.5 5 4 6.2V21h8v-4.8c2.5-1.2 4-3.2 4-6.2 0-4-3.5-7-8-7z"/><path d="M9 21h6"/></svg>
+          </div>
+          <h3>Produits frais</h3>
+          <p>Des ingrédients sélectionnés avec attention pour garantir fraîcheur et qualité à chaque bouchée.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 10h18M5 10l1.5 9h11L19 10M8 10V6a4 4 0 018 0v4"/></svg>
+          </div>
+          <h3>Ambiance conviviale</h3>
+          <p>Un cadre chaleureux et élégant où l'on se sent bien, pour toutes vos envies et occasions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Aperçu du menu -->
+  <section class="section section-preview">
+    <div class="container">
+      <div class="section-heading-row">
+        <div>
+          <p class="eyebrow">Nos spécialités</p>
+          <h2>Un aperçu de notre menu</h2>
+        </div>
+        <a href="menu.html" class="link-arrow">Voir tout le menu <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="preview-grid">
+        <article class="dish-card">
+          <div class="dish-image" style="background-image: url('assets/dish-salad.svg');" role="img" aria-label="Salade fraîcheur"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Salade Fraîcheur</h3>
+              <span class="dish-price">9 €</span>
+            </div>
+            <p>Croquante et colorée, assaisonnée d'une vinaigrette maison.</p>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-image" style="background-image: url('assets/dish-chicken.svg');" role="img" aria-label="Poulet rôti aux herbes"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Poulet Rôti aux Herbes</h3>
+              <span class="dish-price">16 €</span>
+            </div>
+            <p>Tendre et parfumé, servi avec légumes de saison.</p>
+          </div>
+        </article>
+        <article class="dish-card">
+          <div class="dish-image" style="background-image: url('assets/dish-dessert.svg');" role="img" aria-label="Fondant au chocolat"></div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Fondant au Chocolat</h3>
+              <span class="dish-price">8 €</span>
+            </div>
+            <p>Cœur coulant, intense et gourmand, un pur délice.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bandeau réservation -->
+  <section class="section section-cta">
+    <div class="container cta-box">
+      <div class="cta-text">
+        <p class="eyebrow">Réservez votre moment</p>
+        <h2>Une table vous attend</h2>
+        <p>Pour un déjeuner, un dîner ou une célébration, réservez en quelques clics et laissez-nous prendre soin de vous.</p>
+      </div>
+      <div class="cta-action">
+        <a href="reservation.html" class="btn btn-primary btn-light-text">Réserver maintenant</a>
+        <p class="cta-note">Ou appelez-nous au <strong>+33 1 23 45 67 89</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <div class="brand brand-footer">
+          <span class="brand-mark">Diva's</span>
+          <span class="brand-sub">Girl's Restaurant</span>
+        </div>
+        <p>Une cuisine généreuse, une ambiance chaleureuse, et le plaisir de partager.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reservation.html">Réservation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Horaires</h4>
+        <ul class="footer-list">
+          <li><span>Lun - Ven</span> <span>11h00 - 22h00</span></li>
+          <li><span>Samedi</span> <span>12h00 - 23h00</span></li>
+          <li><span>Dimanche</span> <span>12h00 - 17h00</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-list footer-contact">
+          <li>12 Rue de la Saveur, 75000 Paris</li>
+          <li><a href="tel:+33123456789">+33 1 23 45 67 89</a></li>
+          <li><a href="mailto:contact@divasgirls.fr">contact@divasgirls.fr</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year"></span> Diva's Girl's Restaurant. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

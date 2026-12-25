@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" width="800" height="900">
+  <defs>
+    <linearGradient id="linen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efe5d8"/>
+      <stop offset="1" stop-color="#ded1c0"/>
+    </linearGradient>
+    <radialGradient id="ceramic" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset="0.8" stop-color="#f1e9de"/>
+      <stop offset="1" stop-color="#d3c3b1"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="900" fill="url(#linen)"/>
+  <!-- Plis du linge -->
+  <path d="M0 180 L800 90 M0 640 L800 560 M140 0 L60 900" stroke="#d3c3af" stroke-width="2" opacity="0.45"/>
+  <!-- Serviette bordeaux -->
+  <g transform="rotate(-8 180 660)">
+    <rect x="60" y="520" width="240" height="290" rx="4" fill="#7a2e3a"/>
+    <rect x="60" y="520" width="240" height="290" rx="4" fill="none" stroke="#9c4a57" stroke-width="3"/>
+    <path d="M60 560 H300 M60 770 H300" stroke="#e8d9c8" stroke-width="2" opacity="0.5"/>
+  </g>
+  <!-- Assiette centrale -->
+  <g transform="translate(440 420)">
+    <circle cx="8" cy="14" r="242" fill="#2a2522" opacity="0.12"/>
+    <circle cx="0" cy="0" r="240" fill="url(#ceramic)"/>
+    <circle cx="0" cy="0" r="192" fill="none" stroke="#d0bfac" stroke-width="4"/>
+    <circle cx="0" cy="0" r="152" fill="#faf5ed"/>
+    <!-- Dressage gourmand -->
+    <path d="M-95 25 C-70 -45 60 -60 100 5 C80 65 -55 75 -95 25 Z" fill="#b96a52"/>
+    <path d="M-75 15 C-45 -30 45 -40 80 8 C60 48 -40 55 -75 15 Z" fill="#cf8265"/>
+    <g fill="#5f6f52">
+      <ellipse cx="-70" cy="-40" rx="26" ry="12" transform="rotate(-25 -70 -40)"/>
+      <ellipse cx="-20" cy="-58" rx="22" ry="10" transform="rotate(15 -20 -58)"/>
+      <ellipse cx="45" cy="-48" rx="24" ry="11" transform="rotate(30 45 -48)"/>
+      <ellipse cx="88" cy="-8" rx="20" ry="9" transform="rotate(-10 88 -8)"/>
+    </g>
+    <g fill="#e3b25f">
+      <circle cx="-40" cy="45" r="8"/><circle cx="10" cy="55" r="7"/><circle cx="55" cy="42" r="6"/>
+      <circle cx="-5" cy="20" r="5"/><circle cx="30" cy="25" r="5"/>
+    </g>
+    <g stroke="#5f6f52" stroke-width="3" stroke-linecap="round" opacity="0.8">
+      <path d="M-30 -22 Q0 -38 38 -20"/>
+      <path d="M-55 0 Q-10 -14 20 5"/>
+    </g>
+  </g>
+  <!-- Fourchette -->
+  <g transform="translate(110 180) rotate(6)" fill="#c9bfb1" stroke="#a89d8f" stroke-width="2">
+    <rect x="0" y="110" width="14" height="330" rx="6"/>
+    <path d="M-16 0 V95 Q-16 110 0 110 Q16 110 16 95 V0 H9 V90 H3 V0 H-3 V90 H-9 V0 Z"/>
+  </g>
+  <!-- Couteau -->
+  <g transform="translate(690 150) rotate(-5)" fill="#c9bfb1" stroke="#a89d8f" stroke-width="2">
+    <rect x="0" y="130" width="14" height="330" rx="6"/>
+    <path d="M0 0 C22 30 22 85 14 130 H0 Z"/>
+  </g>
+  <!-- Branche d'olivier / herbes -->
+  <g transform="translate(560 730) rotate(-18)" stroke="#5f6f52" stroke-width="4" fill="#5f6f52" opacity="0.85">
+    <path d="M0 0 Q90 -40 190 -10" fill="none"/>
+    <ellipse cx="40" cy="-22" rx="22" ry="8" transform="rotate(-25 40 -22)" stroke="none"/>
+    <ellipse cx="90" cy="-30" rx="24" ry="9" transform="rotate(15 90 -30)" stroke="none"/>
+    <ellipse cx="140" cy="-22" rx="22" ry="8" transform="rotate(-20 140 -22)" stroke="none"/>
+    <ellipse cx="175" cy="-6" rx="20" ry="8" transform="rotate(20 175 -6)" stroke="none"/>
+  </g>
+</svg>
